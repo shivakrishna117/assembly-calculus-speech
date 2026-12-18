@@ -1,0 +1,30 @@
+E1 Convergence (n=1000, k=32, p=0.05)
+  beta=0.00: final step overlap=0.22, support=194 neurons (k=32)
+  beta=0.05: final step overlap=0.97, support=82 neurons (k=32)
+  beta=0.10: final step overlap=1.00, support=71 neurons (k=32)
+  beta=0.20: final step overlap=1.00, support=60 neurons (k=32)
+
+E2 Recall from a partial stimulus (plasticity off during recall)
+  beta=0.05: 50% of stimulus -> overlap with assembly 0.94
+  beta=0.05: 30% of stimulus -> overlap with assembly 0.59
+  beta=0.10: 50% of stimulus -> overlap with assembly 1.00
+  beta=0.10: 30% of stimulus -> overlap with assembly 0.94
+  no learning: 50% of stimulus -> overlap with assembly 0.12
+  no learning: 30% of stimulus -> overlap with assembly 0.16
+  (chance overlap of two random k-sets = k/n = 0.032)
+
+E3 Pattern completion inside the area (no stimulus)
+  beta=0.05: fire 50/30/20% of assembly -> recovered overlap 0.34 / 0.38 / 0.28
+  beta=0.10: fire 50/30/20% of assembly -> recovered overlap 0.97 / 1.00 / 0.94
+
+E4 Two different stimuli into the same area (mean over 5 seeds)
+  beta=0.05: overlap(assembly1, assembly2) = 0.03; assembly1 still recalled after learning s2 = 1.00
+  beta=0.10: overlap(assembly1, assembly2) = 0.45; assembly1 still recalled after learning s2 = 1.00
+  (low overlap = separate assemblies; with strong plasticity the first assembly
+   captures the second stimulus)
+
+E5 Speech: Telugu clips -> stimulus -> assembly
+  319 unique clips, 20 speakers, angry=96, happy=42, neutral=100, sad=81
+  stimulus Jaccard: same emotion 0.039, different emotion 0.027
+  assembly Jaccard: same emotion 0.026, different emotion 0.024  (permutation p = 0.005)
+  assembly Jaccard: same speaker 0.034, different speaker 0.024

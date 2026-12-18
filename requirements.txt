@@ -1,0 +1,3 @@
+numpy
+matplotlib
+librosa  # only for E5 (speech)
