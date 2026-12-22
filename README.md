@@ -63,3 +63,5 @@ natural next step is the sequence operations of Dabagia, Papadimitriou and Vempa
 pip install numpy matplotlib librosa
 python run_experiments.py --telugu-dir PATH_TO_TELUGU_WAVS   # omit the flag to skip E5
 ```
+
+E1-E4 need no data. E5 needs the Telugu clips, which are not included. The results in `results.txt` are from a run in December 2026.
